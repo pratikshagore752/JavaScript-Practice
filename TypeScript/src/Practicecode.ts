@@ -24,10 +24,10 @@ studentID ="mca21";
 console.log(studentID);
 
 
-let result: string | number;
-result = "Pass";
-result = 85;
-console.log(result);
+let result5: string | number;
+result5 = "Pass";
+result5 = 85;
+console.log(result5);
 
 //Type Alias
 
