@@ -31,7 +31,7 @@ function add(a: number, b: number): number {
    return a + b;
 }
 
-//console.log("Addition:", add(10, 20));
+console.log("Addition:", add(10, 20));
 
 //  Optional and Default Parameter
 function greet(name: string = "Guest"): string {
